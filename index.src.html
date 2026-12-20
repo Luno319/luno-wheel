@@ -7891,9 +7891,6 @@ body .note-grid *{color:inherit}
         <span id="coins">0</span>
         <span class="plus" id="buyCoin">+</span>
       </div>
-      <button class="icon-btn" id="soundBtn" title="音效">
-        <svg id="soundIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 9v6h3.5L12 19V5L7.5 9H4z"/><path d="M16 8.5a5 5 0 0 1 0 7"/><path d="M18.8 6a8.6 8.6 0 0 1 0 12"/></svg>
-      </button>
       <button class="icon-btn" id="qualBtn" title="画质">
         <svg viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="14" width="3.4" height="6" rx="1.2"/><rect x="10.3" y="9.5" width="3.4" height="10.5" rx="1.2"/><rect x="16.6" y="5" width="3.4" height="15" rx="1.2"/></svg>
       </button>
@@ -8542,7 +8539,7 @@ const ICONS = {
    ============================================================ */
 /* 球体形态：原创绘制的水晶玻璃球，逐颗抠图去背 */
 /* ===== 主题资源表：两套皮肤只换图与配色，逻辑共用 ===== */
-var TH_IMG={"galaxy":{"ART:linglan-skin":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UYQNbRSpYoZGUkxDJTecqdk5nZg","ART:linglan-icon":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Jcy2bb65rovbSwxb2LucQRwHn0g","ART:linglan-helmet":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Tqd6bqRPkoG6BbxvvDZcVwbtnNf","ART:linglan-crate":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WGD5bbTVlof1pdxjr7Fcij1ynRg","ART:linglan-badge":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PjHgbkE4qoU4M9xEO9dctMbPnue","ART:xingsha-skin":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Fu2IbQR14opnRexKJyjc7Y4Enbe","ART:xingsha-icon":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DCosbyDaCooGjmxOO5KcbEBBn5f","ART:xingsha-helmet":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BsqZb6Gf5oYA8XxFJhkcZ6Cindb","ART:xingsha-crate":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BLbZbQ51Dos9UnxSKvGc3pIFntf","ART:xingsha-badge":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YclVbEvDio9aOlxMrzncH9AcnCg","ART:yinling-skin":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CYqPbnthqoZvUwxWCIicikPOn1E","ART:yinling-icon":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ch4Ybtn8KoeYm0xnr9dc0X4bnuc","ART:yinling-helmet":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TgzSbNFHxoBbuExhpY2cDvZsn8c","ART:yinling-crate":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FQn0bRlxQokBJdx7XOOcB5v7nIh","ART:yinling-badge":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NKwtbxrEpoiLrkxGqvZcDLsRnAf","ART:yelu-skin":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RMv3bKkksoPCnYxZ0NFcKwAvnsg","ART:yelu-icon":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/U3EcbBkW0o1Hl4xTXapcf6Hinug","ART:yelu-helmet":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Z5BBbp0zoogH8gxEQgxcY9rSnte","ART:yelu-crate":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Aggmb6W63oynPcx4tkmc20dQnYg","ART:yelu-badge":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RLM1biisDof4MnxamJOc1Iy5nEg","ART:gun-awm":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EAGhb4OEwo58NtxutbScBRH7nVe","ART:gun-m416":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Xk8FbWE3ToyV9RxqzphcXk0fn0e","ART:gun-ak47":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LeECb2PD8o65LnxNOJ4caTJcnzd","ART:gun-m762":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/L0Bwbmv7JojGzPxgiOUcIAyznDb","ART:gun-scarl":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZMaxbWPRqoBkWWxrO99cQ8u0nkh","ART:gun-ump45":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/I8Oebj2TuoLPD7x7PoDcFgyxnzb","ART:prop-chute":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/X4PybY4vjoxr2Hx8nV1cU2JQnVh","ART:prop-emote":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VSCHbupN1od27pxZAggck98Bnmh","ART:emote-a":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/N8uYbmTtXoKJuXx36wOcZoX3nwf","ART:melee":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TnJ5b8qhxotiw8xolYZc8RiDnjb","ART:drone-crate":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RonZby1wIo23BbxjxU3c6JETnTf","ART:badge-vehicle":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QRhzbkPXTohOgexfHBPcCKmVngh","ART:badge-swap":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JJLWbPbqNovnoXx67ctcwcawnTh","ART:glider-wing":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/O0oZbXPlZoW27yxzrGRclJBendf","ART:prop-glider":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/COb6biVyyovIUaxrTcuc2y3xn7f","ART:badge-gun":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YOzSbapaco60Q7xEkhYcgy1kn2b","ART:badge-vehicle2":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DlGSbF3zmoZA0Rx5UVucExQwnKc","ART:badge-swap2":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FcLHbzkysoi1CSxml4sciXFfnfb","BALL:gold":"https://aka.doubaocdn.com/s/AURRV98jSw","BALL:snow":"https://aka.doubaocdn.com/s/Lyb8YsVC3i","BALL:moon":"https://aka.doubaocdn.com/s/YRVnBQzJtH","BALL:vine":"https://aka.doubaocdn.com/s/MXW3LpShYV","BALL:sakura":"https://aka.doubaocdn.com/s/FACxYeUrs3","K:ICON_TICKET":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Gor9bQwAMoEGQhxwpYjcO8OcnCg","K:ICON_COIN":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BeP4b0FS2oHrYqxKw4mcM692nEc","K:ICON_SHARD":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ah9mbwxCTosiDXx92UCcNqX6nFd","K:ICON_MEDAL":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EeU1bsF8YofQUdxaSBxct9t0nKe","K:ICON_ARMY":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PBNwbPihzoACEyxbIHjcR4C1nFd","K:ICON_T1":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EVWEbRazyozCPqx8AcFc3V71n3t","K:ICON_T3":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/URuKbpaxvoszNdxDNkAcAQsgnzb","K:ICON_T5":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/U1sAblae3onki3xPZEtcfp62nPz","K:ICON_TSTACK":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UAbPbBZyZo14UaxtlqjcL0OlnDe","SFX:click":"https://aka.doubaocdn.com/s/M7DsWdn01j","SFX:eggstop":"https://aka.doubaocdn.com/s/r5G9vyxhnt","SFX:starstop":"https://aka.doubaocdn.com/s/OsbgYScwZY","SFX:pick":"https://aka.doubaocdn.com/s/JEwXGFnta8","SFX:fail":"https://aka.doubaocdn.com/s/tbqdNAbYcM","SFX:plus":"https://aka.doubaocdn.com/s/1SbNZUBSsx","SFX:gain":"https://aka.doubaocdn.com/s/i673Y6DR39","SFX:claim":"https://aka.doubaocdn.com/s/x52bfYyrKh","SFX:spin":"https://aka.doubaocdn.com/s/oT5jQ28FMV","SFX:creditok":"https://aka.doubaocdn.com/s/NEetwEHZ8P","TIER:10":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JOVqbGNlAoqjSExKzBUczLjRnKg","TIER:60":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WLSFbq0d5ovRe2xG3fWcptdXn8c","TIER:300":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/S7ezbpTrNojQg8xlNO2ccTTenwb","TIER:680":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PuKvbneIko3NS4xHiauckJfNnRb","TIER:1280":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/R15sbXVktoWIV4xkUmNczlixn5f","TIER:1980":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HXeibS3t9o7Ha1xvnxhcwcbQn8V","TIER:3280":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Q0MRbYPpHoZ6JrxUCiNcmR5Hnwh","TIER:6480":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IOnYbUuwiodfkTxg5gbcG6RqnBf","TIER:8980":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Hs5kbIBcDoA35XxF29TcsWJOnch","TIER:12980":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Whz5bEoCFogi4XxuC77cpnEHnGf","wordmark":"https://aka.doubaocdn.com/s/Bgo141XurV","rc1":"https://aka.doubaocdn.com/s/WaVStuPEBY","rc2":"https://aka.doubaocdn.com/s/p2YJ283DXA","note":"https://aka.doubaocdn.com/s/oaVUGVclff","egg":"https://aka.doubaocdn.com/s/01Et6GVKo6","plate":"https://aka.doubaocdn.com/s/Nv36I80dO4","exhero":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/W4fGbIv1GouzVyxKhdGcWv7vnFh","video":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Xu9Xb7PD7o9bssxvl9YckUhznsc","icon_target_abyss":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OfPXbT6VUoxDpDxAllxcwzqMnIH","icon_target_galaxy":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SGiIbt6NpoT2woxOcp4chP6dnTg","jelly1":"","jelly2":""},"abyss":{"ART:linglan-skin":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KjfnbxGkBozqdnxNpYCc7iWinwL","ART:linglan-icon":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OYHgbOgp1oo8qTxJPt4cVwtNnFd","ART:linglan-helmet":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BrKybs2NtoONhZxXUzjcHUgZnGc","ART:linglan-crate":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/F9zVbB2R5ojvCsxx6B1crAejn7e","ART:linglan-badge":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WAB8bdb2xocAeTxJZphc2undnve","ART:xingsha-skin":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/C4iwbvqODooWMdxCqwGc1cofnbh","ART:xingsha-icon":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AJlmbxNiToewM1xQyolccAjUn3g","ART:xingsha-helmet":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ri1vb8URToJWlcxspf3cYjQ1nYb","ART:xingsha-crate":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YYChb6UOgoxYqzxSQF1cweNvnHd","ART:xingsha-badge":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/GjvkbtCRhoqN7wxMxEOcfIqmnyf","ART:yinling-skin":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FTKfb1NxpoXSB6x9hzpcQkvIn6d","ART:yinling-icon":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SKSFbOg7rocqoGxrKhncrlVPnsc","ART:yinling-helmet":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/H6q5bieOnoCCWhx3MHtcKU59nzg","ART:yinling-crate":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BWNqbKaoVovCNFxQ0EEcev1cnyf","ART:yinling-badge":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HynNbMjg5oQix3xy0FMc6OHEnNd","ART:yelu-skin":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Wf0MbGWFKoeSa5xtcp1c4D5inHd","ART:yelu-icon":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HLChbS2WEoq6JkxWAA3c5Uc7nSf","ART:yelu-helmet":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Wm5xbN9Rsoara8x71IFco9xKn4b","ART:yelu-crate":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QutwbGfdtognGzxe5ZAcdw2UnAe","ART:yelu-badge":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PXy4bcmUDotA7ixJErMckob4n0b","ART:gun-awm":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YlKKbNoi4oo6smxKMXicP5dEnrb","ART:gun-m416":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JqChbqhtLoh1abxicCTcM7lwnNb","ART:gun-ak47":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SM0TbkPhQowF82xFg9QcybCmnbd","ART:gun-m762":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AKUnbGHTUoMv1LxIyeMcijslnmg","ART:gun-scarl":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AmRobWhvqoXmQwxDRdsciOb8npf","ART:gun-ump45":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Th4pbcUXyoawlwxM4zVcGsuvn4c","ART:prop-chute":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Kly4bw9vKosvTnxBPnVchOIynAc","ART:prop-emote":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FXCwbsPQsol825xbSbXcVTjInde","ART:emote-a":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YP2ebyyJaonKhVx1c9AcumydnJf","ART:melee":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IlzvbiSoRoqSFDxA26YcM14Ynke","ART:drone-crate":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XJFqbxnw2oHExuxFCrpcZV7tn7b","ART:badge-vehicle":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UKr8bDGiEoxsIfxBFgCc5MBjnJf","ART:badge-swap":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AL6Tbfy6Io4xjyxWBq5cTMZKnfb","ART:glider-wing":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Z563b6ABaoZEnqx4xmtcOTbwnic","ART:prop-glider":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AFArbo19QoG52Px7TA7cEmeDnRe","ART:badge-gun":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Pa1nbD6K7oJfChx3fFicOxdAn2b","ART:badge-vehicle2":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OpetbPnpDoKFdCx9trAcAMsCnid","ART:badge-swap2":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FbGqbxE5rohEb5xkhUGcIRy0n5c","BALL:gold":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OlBpbBEc4o7cxzxjgHec9X8Wn0b","BALL:snow":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OQn7b3Qnxob90cxj8fEcrBmyn4c","BALL:moon":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XkVpbvhxLoUMfXxBVmzcK2D2n6H","BALL:vine":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/N9QWbnIWLocgN8xRMkDceUkJnCf","BALL:sakura":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PMdGbrBqjo2eHrxmIaCcSPnwnmb","K:ICON_TICKET":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SBInbgsM4oQKESxS33PcL2JWnJz","K:ICON_COIN":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MfklbnUBxoIGvkxbIsVcPshNnVZ","K:ICON_SHARD":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BipWb9zifoYPx5xqfdVcWuw6nrc","K:ICON_MEDAL":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RkYzbH8dZo7asYxmMWNckr3bnUc","K:ICON_ARMY":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LVyDb046Bo8c8QxVZIdcTR4fnhi","K:ICON_T1":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PB48bJ4OkoLMSfx5eJQcTYO4nPh","K:ICON_T3":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Bm2lbHp11oZ35Hx1VhackdHPn5d","K:ICON_T5":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/G2UsbxD3aoNICGxKAF5cxvB0n4d","K:ICON_TSTACK":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RczvbUP0xoplHZxOQmPcvJDBnjb","SFX:click":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Alvmbhm0Io8Cbdx0uxOcDQncn7g","SFX:eggstop":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Kuvob6CfAo2SgUxaKR9c9y9jnwh","SFX:starstop":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Rk4VbK18movyDaxmKN4c935inSr","SFX:pick":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CeQFb7n5eoaTiXxqPRjcylMQnDe","SFX:fail":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JLuMboCSHoXaupxcUIMcwuEynLd","SFX:plus":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TNSxb8HeCozki6x76xacbWg6n6b","SFX:gain":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SnDFblf91oyOePxRCakc8hwTn3b","SFX:claim":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SnDFblf91oyOePxRCakc8hwTn3b","SFX:spin":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TG5hbAdVBotItNxyDa7ctogwn2g","SFX:creditok":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AiPybpjuyoSvfcx8ftIcKWV4nah","TIER:10":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RTXDbHkMjogPjvxsP5Scz1Hpneg","TIER:60":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AKlBb92pAoDWtqxd3SgcWIO4n8g","TIER:300":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RM6KbhrWSoBY9BxDGijc498On8e","TIER:680":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/B7b2bClBcouFtrxmAEEcKx68nLb","TIER:1280":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Hl6pb6oBWobZ2WxdLAMcY1wGnyg","TIER:1980":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Hh0TbfEVkoHacWx1C0tcpjs3nye","TIER:3280":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/S5CcbkhW1oQgo5x27BrcHgfLnQe","TIER:6480":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Zj0Sbok5modioHxhPCPcYIh9nBb","TIER:8980":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Qd43bPtPiooBgbxzqpCc9R18nMg","TIER:12980":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NEhQb3qnJoLrKIxRXXhcN5Venlg","wordmark":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MGNZb4GbcoZWIzxskRxcmPfhnqc","rc1":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IGuWbQJV8oaBYlxIAVFcCSMenJd","rc2":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CVINb3aPvoF0wKx4PAwcZTcEnXe","note":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ikayb44T9oarjXxdnu4clyNEnLb","egg":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BfWsbpLtWoPVSSxXlIBcz9lanYb","plate":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HaAebtKqNoygdpxGPGKcSkH1n4b","exhero":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XhYybn7mtoXXilxWuDZc0WcUnhg","video":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/E7aqbNmyBoPRgoxNyZmc1kxznib","icon_target_abyss":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OfPXbT6VUoxDpDxAllxcwzqMnIH","icon_target_galaxy":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SGiIbt6NpoT2woxOcp4chP6dnTg","jelly1":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OGHVbvxOgo0lU5xUXhWcAam8nCc","jelly2":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UGoTbZOaCoYtWpxpYhoc4HxPnCb"}};
+var TH_IMG={"galaxy":{"ART:linglan-skin":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UYQNbRSpYoZGUkxDJTecqdk5nZg","ART:linglan-icon":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Jcy2bb65rovbSwxb2LucQRwHn0g","ART:linglan-helmet":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Tqd6bqRPkoG6BbxvvDZcVwbtnNf","ART:linglan-crate":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WGD5bbTVlof1pdxjr7Fcij1ynRg","ART:linglan-badge":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PjHgbkE4qoU4M9xEO9dctMbPnue","ART:xingsha-skin":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Fu2IbQR14opnRexKJyjc7Y4Enbe","ART:xingsha-icon":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DCosbyDaCooGjmxOO5KcbEBBn5f","ART:xingsha-helmet":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BsqZb6Gf5oYA8XxFJhkcZ6Cindb","ART:xingsha-crate":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BLbZbQ51Dos9UnxSKvGc3pIFntf","ART:xingsha-badge":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YclVbEvDio9aOlxMrzncH9AcnCg","ART:yinling-skin":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CYqPbnthqoZvUwxWCIicikPOn1E","ART:yinling-icon":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ch4Ybtn8KoeYm0xnr9dc0X4bnuc","ART:yinling-helmet":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TgzSbNFHxoBbuExhpY2cDvZsn8c","ART:yinling-crate":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FQn0bRlxQokBJdx7XOOcB5v7nIh","ART:yinling-badge":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NKwtbxrEpoiLrkxGqvZcDLsRnAf","ART:yelu-skin":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RMv3bKkksoPCnYxZ0NFcKwAvnsg","ART:yelu-icon":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/U3EcbBkW0o1Hl4xTXapcf6Hinug","ART:yelu-helmet":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Z5BBbp0zoogH8gxEQgxcY9rSnte","ART:yelu-crate":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Aggmb6W63oynPcx4tkmc20dQnYg","ART:yelu-badge":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RLM1biisDof4MnxamJOc1Iy5nEg","ART:gun-awm":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EAGhb4OEwo58NtxutbScBRH7nVe","ART:gun-m416":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Xk8FbWE3ToyV9RxqzphcXk0fn0e","ART:gun-ak47":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LeECb2PD8o65LnxNOJ4caTJcnzd","ART:gun-m762":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/L0Bwbmv7JojGzPxgiOUcIAyznDb","ART:gun-scarl":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZMaxbWPRqoBkWWxrO99cQ8u0nkh","ART:gun-ump45":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/I8Oebj2TuoLPD7x7PoDcFgyxnzb","ART:prop-chute":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/X4PybY4vjoxr2Hx8nV1cU2JQnVh","ART:prop-emote":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VSCHbupN1od27pxZAggck98Bnmh","ART:emote-a":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/N8uYbmTtXoKJuXx36wOcZoX3nwf","ART:melee":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TnJ5b8qhxotiw8xolYZc8RiDnjb","ART:drone-crate":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RonZby1wIo23BbxjxU3c6JETnTf","ART:badge-vehicle":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QRhzbkPXTohOgexfHBPcCKmVngh","ART:badge-swap":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JJLWbPbqNovnoXx67ctcwcawnTh","ART:glider-wing":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/O0oZbXPlZoW27yxzrGRclJBendf","ART:prop-glider":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/COb6biVyyovIUaxrTcuc2y3xn7f","ART:badge-gun":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YOzSbapaco60Q7xEkhYcgy1kn2b","ART:badge-vehicle2":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DlGSbF3zmoZA0Rx5UVucExQwnKc","ART:badge-swap2":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FcLHbzkysoi1CSxml4sciXFfnfb","BALL:gold":"https://aka.doubaocdn.com/s/AURRV98jSw","BALL:snow":"https://aka.doubaocdn.com/s/Lyb8YsVC3i","BALL:moon":"https://aka.doubaocdn.com/s/YRVnBQzJtH","BALL:vine":"https://aka.doubaocdn.com/s/MXW3LpShYV","BALL:sakura":"https://aka.doubaocdn.com/s/FACxYeUrs3","K:ICON_TICKET":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Gor9bQwAMoEGQhxwpYjcO8OcnCg","K:ICON_COIN":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BeP4b0FS2oHrYqxKw4mcM692nEc","K:ICON_SHARD":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ah9mbwxCTosiDXx92UCcNqX6nFd","K:ICON_MEDAL":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EeU1bsF8YofQUdxaSBxct9t0nKe","K:ICON_ARMY":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PBNwbPihzoACEyxbIHjcR4C1nFd","K:ICON_T1":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EVWEbRazyozCPqx8AcFc3V71n3t","K:ICON_T3":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/URuKbpaxvoszNdxDNkAcAQsgnzb","K:ICON_T5":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/U1sAblae3onki3xPZEtcfp62nPz","K:ICON_TSTACK":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UAbPbBZyZo14UaxtlqjcL0OlnDe","TIER:10":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JOVqbGNlAoqjSExKzBUczLjRnKg","TIER:60":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WLSFbq0d5ovRe2xG3fWcptdXn8c","TIER:300":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/S7ezbpTrNojQg8xlNO2ccTTenwb","TIER:680":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PuKvbneIko3NS4xHiauckJfNnRb","TIER:1280":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/R15sbXVktoWIV4xkUmNczlixn5f","TIER:1980":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HXeibS3t9o7Ha1xvnxhcwcbQn8V","TIER:3280":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Q0MRbYPpHoZ6JrxUCiNcmR5Hnwh","TIER:6480":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IOnYbUuwiodfkTxg5gbcG6RqnBf","TIER:8980":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Hs5kbIBcDoA35XxF29TcsWJOnch","TIER:12980":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Whz5bEoCFogi4XxuC77cpnEHnGf","wordmark":"https://aka.doubaocdn.com/s/Bgo141XurV","rc1":"https://aka.doubaocdn.com/s/WaVStuPEBY","rc2":"https://aka.doubaocdn.com/s/p2YJ283DXA","note":"https://aka.doubaocdn.com/s/oaVUGVclff","egg":"https://aka.doubaocdn.com/s/01Et6GVKo6","plate":"https://aka.doubaocdn.com/s/Nv36I80dO4","exhero":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/W4fGbIv1GouzVyxKhdGcWv7vnFh","video":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Xu9Xb7PD7o9bssxvl9YckUhznsc","icon_target_abyss":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OfPXbT6VUoxDpDxAllxcwzqMnIH","icon_target_galaxy":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SGiIbt6NpoT2woxOcp4chP6dnTg","jelly1":"","jelly2":""},"abyss":{"ART:linglan-skin":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KjfnbxGkBozqdnxNpYCc7iWinwL","ART:linglan-icon":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OYHgbOgp1oo8qTxJPt4cVwtNnFd","ART:linglan-helmet":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BrKybs2NtoONhZxXUzjcHUgZnGc","ART:linglan-crate":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/F9zVbB2R5ojvCsxx6B1crAejn7e","ART:linglan-badge":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WAB8bdb2xocAeTxJZphc2undnve","ART:xingsha-skin":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/C4iwbvqODooWMdxCqwGc1cofnbh","ART:xingsha-icon":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AJlmbxNiToewM1xQyolccAjUn3g","ART:xingsha-helmet":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ri1vb8URToJWlcxspf3cYjQ1nYb","ART:xingsha-crate":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YYChb6UOgoxYqzxSQF1cweNvnHd","ART:xingsha-badge":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/GjvkbtCRhoqN7wxMxEOcfIqmnyf","ART:yinling-skin":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FTKfb1NxpoXSB6x9hzpcQkvIn6d","ART:yinling-icon":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SKSFbOg7rocqoGxrKhncrlVPnsc","ART:yinling-helmet":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/H6q5bieOnoCCWhx3MHtcKU59nzg","ART:yinling-crate":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BWNqbKaoVovCNFxQ0EEcev1cnyf","ART:yinling-badge":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HynNbMjg5oQix3xy0FMc6OHEnNd","ART:yelu-skin":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Wf0MbGWFKoeSa5xtcp1c4D5inHd","ART:yelu-icon":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HLChbS2WEoq6JkxWAA3c5Uc7nSf","ART:yelu-helmet":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Wm5xbN9Rsoara8x71IFco9xKn4b","ART:yelu-crate":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QutwbGfdtognGzxe5ZAcdw2UnAe","ART:yelu-badge":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PXy4bcmUDotA7ixJErMckob4n0b","ART:gun-awm":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YlKKbNoi4oo6smxKMXicP5dEnrb","ART:gun-m416":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JqChbqhtLoh1abxicCTcM7lwnNb","ART:gun-ak47":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SM0TbkPhQowF82xFg9QcybCmnbd","ART:gun-m762":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AKUnbGHTUoMv1LxIyeMcijslnmg","ART:gun-scarl":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AmRobWhvqoXmQwxDRdsciOb8npf","ART:gun-ump45":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Th4pbcUXyoawlwxM4zVcGsuvn4c","ART:prop-chute":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Kly4bw9vKosvTnxBPnVchOIynAc","ART:prop-emote":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FXCwbsPQsol825xbSbXcVTjInde","ART:emote-a":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YP2ebyyJaonKhVx1c9AcumydnJf","ART:melee":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IlzvbiSoRoqSFDxA26YcM14Ynke","ART:drone-crate":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XJFqbxnw2oHExuxFCrpcZV7tn7b","ART:badge-vehicle":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UKr8bDGiEoxsIfxBFgCc5MBjnJf","ART:badge-swap":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AL6Tbfy6Io4xjyxWBq5cTMZKnfb","ART:glider-wing":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Z563b6ABaoZEnqx4xmtcOTbwnic","ART:prop-glider":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AFArbo19QoG52Px7TA7cEmeDnRe","ART:badge-gun":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Pa1nbD6K7oJfChx3fFicOxdAn2b","ART:badge-vehicle2":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OpetbPnpDoKFdCx9trAcAMsCnid","ART:badge-swap2":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FbGqbxE5rohEb5xkhUGcIRy0n5c","BALL:gold":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OlBpbBEc4o7cxzxjgHec9X8Wn0b","BALL:snow":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OQn7b3Qnxob90cxj8fEcrBmyn4c","BALL:moon":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XkVpbvhxLoUMfXxBVmzcK2D2n6H","BALL:vine":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/N9QWbnIWLocgN8xRMkDceUkJnCf","BALL:sakura":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PMdGbrBqjo2eHrxmIaCcSPnwnmb","K:ICON_TICKET":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SBInbgsM4oQKESxS33PcL2JWnJz","K:ICON_COIN":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MfklbnUBxoIGvkxbIsVcPshNnVZ","K:ICON_SHARD":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BipWb9zifoYPx5xqfdVcWuw6nrc","K:ICON_MEDAL":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RkYzbH8dZo7asYxmMWNckr3bnUc","K:ICON_ARMY":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LVyDb046Bo8c8QxVZIdcTR4fnhi","K:ICON_T1":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PB48bJ4OkoLMSfx5eJQcTYO4nPh","K:ICON_T3":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Bm2lbHp11oZ35Hx1VhackdHPn5d","K:ICON_T5":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/G2UsbxD3aoNICGxKAF5cxvB0n4d","K:ICON_TSTACK":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RczvbUP0xoplHZxOQmPcvJDBnjb","TIER:10":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RTXDbHkMjogPjvxsP5Scz1Hpneg","TIER:60":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AKlBb92pAoDWtqxd3SgcWIO4n8g","TIER:300":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RM6KbhrWSoBY9BxDGijc498On8e","TIER:680":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/B7b2bClBcouFtrxmAEEcKx68nLb","TIER:1280":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Hl6pb6oBWobZ2WxdLAMcY1wGnyg","TIER:1980":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Hh0TbfEVkoHacWx1C0tcpjs3nye","TIER:3280":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/S5CcbkhW1oQgo5x27BrcHgfLnQe","TIER:6480":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Zj0Sbok5modioHxhPCPcYIh9nBb","TIER:8980":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Qd43bPtPiooBgbxzqpCc9R18nMg","TIER:12980":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NEhQb3qnJoLrKIxRXXhcN5Venlg","wordmark":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MGNZb4GbcoZWIzxskRxcmPfhnqc","rc1":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IGuWbQJV8oaBYlxIAVFcCSMenJd","rc2":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CVINb3aPvoF0wKx4PAwcZTcEnXe","note":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ikayb44T9oarjXxdnu4clyNEnLb","egg":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BfWsbpLtWoPVSSxXlIBcz9lanYb","plate":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HaAebtKqNoygdpxGPGKcSkH1n4b","exhero":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XhYybn7mtoXXilxWuDZc0WcUnhg","video":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/E7aqbNmyBoPRgoxNyZmc1kxznib","icon_target_abyss":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OfPXbT6VUoxDpDxAllxcwzqMnIH","icon_target_galaxy":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SGiIbt6NpoT2woxOcp4chP6dnTg","jelly1":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OGHVbvxOgo0lU5xUXhWcAam8nCc","jelly2":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UGoTbZOaCoYtWpxpYhoc4HxPnCb"}};
 var TH_CUR='abyss';
 function thGet(k){var t=TH_IMG[TH_CUR]||{};return t[k]!==undefined?t[k]:((TH_IMG.galaxy||{})[k]||'');}
 
@@ -8825,7 +8822,7 @@ function hexPath(cx,cy,r){
 /* ============================================================
    音效
    ============================================================ */
-/* ===== 真实音效（用户上传，已托管 CDN） ===== */
+/* ===== 图标资源 ===== */
 const M='';
 let ICON_TICKET=thGet('K:ICON_TICKET');
 let ICON_COIN=thGet('K:ICON_COIN');
@@ -8850,167 +8847,16 @@ let ICON_TIER={
   12980:thGet('TIER:12980')
 };
 
-/* 音效统一为 AAC-LC 32kHz 单声道（原 44.1k 立体声 160kbps 的 39% 体积、解码内存降到 37%） */
-const SFX_SRC={
-  click: thGet('SFX:click'),
-  eggstop: thGet('SFX:eggstop'),
-  starstop: thGet('SFX:starstop'),
-  pick: thGet('SFX:pick'),
-  fail: thGet('SFX:fail'),
-  plus: thGet('SFX:plus'),
-  gain: thGet('SFX:gain'),
-  claim: thGet('SFX:claim'),
-  spin: thGet('SFX:spin'),
-  creditok: thGet('SFX:creditok'),   /* 点券充值成功（已降压到与其他音效同级） */
-};
-const SFX_VOL={click:.5,pick:.95,fail:.9,plus:.7,gain:.92,claim:.92,spin:.5,eggstop:.6,starstop:.65,creditok:.8};
+/* ===== 音效已移除：本页不加载、不引用、不播放任何音频资源 ===== */
+const sfx={ click(){}, tick(){}, up(){}, big(){}, end(){}, claim(){} };
+function playSfx(){ return null; }
+function clickSfx(){}
+function startSpinSfx(){}
+function stopSpinSfx(){}
+function stopAllSfx(){}
+function unlockAudio(){}
+function preloadSfx(){}
 
-/* ===== 音频引擎：进页面就把 mp3 全部抓下来解码成 AudioBuffer，点击时零解码延迟 ===== */
-const AC = window.AudioContext || window.webkitAudioContext;
-let actx=null, master=null;
-const bufCache={};            /* key -> 已解码 AudioBuffer（常驻内存） */
-const elPool={};              /* 兜底：<audio> 元素池（解码未完成时用） */
-const liveHandles=new Set();  /* 正在发声的句柄，用于一键静音 */
-
-function initAudio(){
-  if(actx||!AC) return actx;
-  /* 音效统一 32kHz：上下文也用 32k，解码不再重采样，PCM 内存再降约 27%
-     （个别浏览器不接受 sampleRate 选项时回退到默认上下文，功能不受影响） */
-  try{ actx=new AC({latencyHint:'interactive', sampleRate:32000}); }
-  catch(e){
-    try{ actx=new AC({latencyHint:'interactive'}); }
-    catch(e2){ actx=null; return null; }
-  }
-  try{
-    master=actx.createGain(); master.gain.value=1; master.connect(actx.destination);
-  }catch(e){ actx=null; return null; }
-  return actx;
-}
-function unlockAudio(){                    /* 首次用户手势：唤醒被浏览器挂起的 AudioContext */
-  const c=initAudio(); if(!c) return;
-  if(c.state!=='running'){ try{ c.resume(); }catch(e){} }
-}
-
-const SFX_ORDER=['click','plus','pick','gain','creditok','claim','fail','eggstop','starstop','spin'];
-let _pending=null,_loading=0,_preloadStarted=false;
-function decodeAb(ab){
-  return new Promise((res,rej)=>{
-    let done=false;
-    const ok=b=>{ if(!done){ done=true; res(b); } };
-    const bad=e=>{ if(!done){ done=true; rej(e); } };
-    try{
-      const pr=actx.decodeAudioData(ab, ok, bad);
-      if(pr && pr.then) pr.then(ok, bad);
-    }catch(e){ bad(e); }
-  });
-}
-function preloadSfx(){
-  if(_preloadStarted) return; _preloadStarted=true;
-  if(!initAudio()) return;
-  _pending=SFX_ORDER.filter(k=>SFX_SRC[k] && !bufCache[k]);
-  pumpSfx();
-}
-function pumpSfx(){                        /* 3 路并发拉取+解码，不抢主线程 */
-  if(!actx||!_pending) return;
-  while(_pending.length && _loading<3){
-    const k=_pending.shift(); _loading++;
-    fetch(SFX_SRC[k],{cache:'force-cache'})
-      .then(r=>r.ok?r.arrayBuffer():Promise.reject(new Error('http')))
-      .then(ab=>decodeAb(ab))
-      .then(buf=>{ if(buf) bufCache[k]=buf; })
-      .catch(()=>{})
-      .then(()=>{ _loading--; pumpSfx(); });
-  }
-}
-
-function playSfx(k,opt){
-  if(!state.sound) return null;
-  const src=SFX_SRC[k]; if(!src) return null;
-  const o=opt||{};
-  const vol=Math.max(0,Math.min(1,(SFX_VOL[k]||.8)*(o.gain==null?1:o.gain)));
-  const c=initAudio();
-  const buf=bufCache[k];
-
-  if(c && buf){                            /* 主路径：内存里的采样直接播，无新建无解码 */
-    if(c.state!=='running'){ try{ c.resume(); }catch(e){} }
-    let node=null,g=null,h=null;
-    try{
-      node=c.createBufferSource(); node.buffer=buf;
-      if(o.rate) node.playbackRate.value=o.rate;
-      g=c.createGain(); g.gain.value=vol;
-      node.connect(g); g.connect(master);
-      node.start(c.currentTime+0.004);
-    }catch(e){ return null; }
-    h={
-      kind:'buf',
-      setVolume(v){ try{ g.gain.value=Math.max(0,Math.min(1,v)); }catch(e){} },
-      fadeOut(ms){
-        try{
-          const t=c.currentTime, v0=g.gain.value;
-          g.gain.cancelScheduledValues(t);
-          g.gain.setValueAtTime(v0,t);
-          g.gain.linearRampToValueAtTime(0,t+ms/1000);
-        }catch(e){}
-        setTimeout(()=>{ try{ node.stop(); }catch(e){} liveHandles.delete(h); }, ms+40);
-      },
-      stop(){ try{ node.stop(); }catch(e){} liveHandles.delete(h); }
-    };
-    node.onended=()=>{ try{ g.disconnect(); }catch(e){} liveHandles.delete(h); };
-    liveHandles.add(h);
-    return h;
-  }
-
-  /* 兜底：音频还没解码完 / 不支持 WebAudio 时走元素池 */
-  const pool=elPool[k]||(elPool[k]=[]);
-  let a=pool.find(x=>x.paused||x.ended);
-  if(!a){
-    a=new Audio(src); a.preload='auto';
-    pool.push(a);
-    if(pool.length>4){ const dead=pool.shift(); try{ dead.pause(); }catch(e){} }
-  }else{ try{ a.currentTime=0; }catch(e){} }
-  a.volume=vol;
-  try{ const pr=a.play(); if(pr&&pr.catch) pr.catch(()=>{}); }catch(e){}
-  return {
-    kind:'el', el:a,
-    setVolume(v){ try{ a.volume=Math.max(0,Math.min(1,v)); }catch(e){} },
-    fadeOut(ms){
-      const v0=a.volume, t0=performance.now();
-      (function step(){
-        const p=Math.min(1,(performance.now()-t0)/ms);
-        try{ a.volume=Math.max(0,v0*(1-p)); }catch(e){}
-        if(p<1) requestAnimationFrame(step); else { try{ a.pause(); }catch(e){} }
-      })();
-    },
-    stop(){ try{ a.pause(); }catch(e){} }
-  };
-}
-/* 点击音：由全局 pointerdown 统一触发，任何位置一点就响；25ms 内只响一次防叠音 */
-let _clickT=0;
-function clickSfx(){ const n=performance.now(); if(n-_clickT<25) return; _clickT=n; playSfx('click'); }
-/* 转盘转动音：起转播放，落定时淡出，避免盖住落位音 */
-let spinAudio=null;
-function startSpinSfx(){ stopSpinSfx(0); spinAudio=playSfx('spin'); }
-function stopAllSfx(){
-  stopSpinSfx(0);
-  liveHandles.forEach(h=>{ try{ h.stop(); }catch(e){} });
-  liveHandles.clear();
-  Object.keys(elPool).forEach(k=>elPool[k].forEach(a=>{ try{ a.pause(); a.currentTime=0; }catch(e){} }));
-}
-function stopSpinSfx(fade){
-  const h=spinAudio; spinAudio=null;
-  if(!h) return;
-  const f=fade==null?200:fade;
-  if(f<=0){ try{ h.stop(); }catch(e){} return; }
-  try{ h.fadeOut(f); }catch(e){ try{ h.stop(); }catch(_e){} }
-}
-const sfx={
-  click(){},                                                          /* 屏幕点击音由全局 pointerdown 统一处理 */
-  tick(){},                                                           /* 节拍交给真实“转盘”音效，不再叠合成音 */
-  up(){},                                                            /* 加星音由星条逐颗触发，避免重复叠音 */
-  big(){},                                                           /* 同上：保护必升也交给星条逐颗播放 */
-  end(){ playSfx('fail'); },                                          /* 碎星 / 追加失败 / 余额不足 */
-  claim(){ playSfx('claim'); }                                        /* 领取道具 */
-};
 
 /* ============================================================
    构建转盘
@@ -11327,14 +11173,6 @@ applyQuality(true);
   raf=requestAnimationFrame(loop);
 })();
 
-$('#soundBtn').addEventListener('click',()=>{
-  state.sound=!state.sound;
-  if(!state.sound){ stopAllSfx(); }
-  $('#soundBtn').classList.toggle('muted',!state.sound);
-  $('#soundIcon').innerHTML = state.sound
-    ? '<path d="M4 9v6h3.5L12 19V5L7.5 9H4z"/><path d="M16 8.5a5 5 0 0 1 0 7"/><path d="M18.8 6a8.6 8.6 0 0 1 0 12"/>'
-    : '<path d="M4 9v6h3.5L12 19V5L7.5 9H4z"/><path d="M17 9.5l5 5M22 9.5l-5 5"/>';
-});
 $('#exitBtn').addEventListener('click',()=>toast('演示页面 · 关闭按钮仅作样式演示'));
 
 
@@ -11978,7 +11816,6 @@ function thApplyVars(){
   for(i in ART){ v=thGet('ART:'+i); if(v) ART[i]=v; }
   for(i in BALL){ v=thGet('BALL:'+i); if(v) BALL[i]=v; }
   for(i in ICON_TIER){ v=thGet('TIER:'+i); if(v) ICON_TIER[i]=v; }
-  for(i in SFX_SRC){ v=thGet('SFX:'+i); if(v) SFX_SRC[i]=v; }
   ICON_TICKET=thGet('K:ICON_TICKET'); ICON_COIN=thGet('K:ICON_COIN'); ICON_SHARD=thGet('K:ICON_SHARD');
   ICON_MEDAL=thGet('K:ICON_MEDAL'); ICON_ARMY=thGet('K:ICON_ARMY'); ICON_T1=thGet('K:ICON_T1');
   ICON_T3=thGet('K:ICON_T3'); ICON_T5=thGet('K:ICON_T5'); ICON_TSTACK=thGet('K:ICON_TSTACK');
